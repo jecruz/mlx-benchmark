@@ -1,5 +1,9 @@
 # MLX Benchmark
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![MLX](https://img.shields.io/badge/MLX-0.30+-orange.svg)](https://github.com/ml-explore/mlx)
+
 A comprehensive benchmarking tool for MLX models on Apple Silicon.
 
 ## Features
